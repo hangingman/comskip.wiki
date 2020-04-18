@@ -1,7 +1,7 @@
 # Build
 
 ```
- $ git clone https://github.com/Hiroyuki-Nagata/comskip.git
+ $ git clone https://github.com/hangingman/comskip.git
  $ cd path/to/comskip/
  $ git submodule init
  $ git submodule update
