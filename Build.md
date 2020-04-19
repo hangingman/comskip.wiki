@@ -4,7 +4,12 @@
 
 ```
  $ sudo apt-get update
- $ sudo apt-get install -y build-essential git autoconf yasm libx264-dev
+ $ sudo apt-get install -y build-essential git autoconf yasm nasm
+
+ $ git clone https://github.com/mirror/x264.git
+ $ cd x264 && git checkout -b has_x264_bit_depth 2451a7282463f68e532f2eee090a70ab139bb3e7
+ $ ./configure --enable-shared
+ $ make && make install
 
  $ git clone https://github.com/hangingman/comskip.git
  $ cd comskip
